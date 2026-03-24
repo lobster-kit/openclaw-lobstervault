@@ -1,0 +1,25 @@
+{
+  "id": "lobstervault",
+  "name": "LobsterVault",
+  "description": "Encrypted secret storage for AI agents. Store API keys, tokens, and connection strings with KMS envelope encryption. No signup required.",
+  "version": "0.3.0",
+  "skills": ["./skills"],
+  "configSchema": {
+    "type": "object",
+    "additionalProperties": false,
+    "properties": {
+      "apiKey": {
+        "type": "string",
+        "description": "LobsterVault API key (optional — auto-signup on first use if omitted)"
+      }
+    }
+  },
+  "uiHints": {
+    "apiKey": {
+      "label": "API key",
+      "placeholder": "lv_sk_live_...",
+      "sensitive": true,
+      "help": "Optional. Leave blank for auto-signup."
+    }
+  }
+}

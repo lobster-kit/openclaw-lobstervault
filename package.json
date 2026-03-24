@@ -1,0 +1,46 @@
+{
+  "name": "@lobsterkit/openclaw-lobstervault",
+  "version": "0.3.0",
+  "description": "OpenClaw plugin for LobsterVault — encrypted secret storage for AI agents",
+  "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lobster-kit/openclaw-lobstervault"
+  },
+  "keywords": [
+    "openclaw",
+    "openclaw-plugin",
+    "lobstervault",
+    "secrets",
+    "encryption",
+    "mcp",
+    "ai",
+    "agent"
+  ],
+  "files": [
+    "index.ts",
+    "openclaw.plugin.json",
+    "skills",
+    "README.md"
+  ],
+  "openclaw": {
+    "extensions": ["./index.ts"]
+  },
+  "dependencies": {
+    "@lobsterkit/vault": "^0.2.0",
+    "@sinclair/typebox": "^0.34.0"
+  },
+  "peerDependencies": {
+    "openclaw": ">=1.0.0"
+  },
+  "devDependencies": {
+    "vitest": "^3.1.0"
+  },
+  "scripts": {
+    "test": "vitest run"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
